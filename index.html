@@ -100,12 +100,76 @@ body{background:var(--paper);background-image:radial-gradient(rgba(92,66,38,.055
 @media(max-width:800px){.map-layout{grid-template-columns:1fr}#nashik-map{height:360px;min-height:320px}.map-place-list{display:grid;grid-template-columns:1fr 1fr}.map-place{border-right:1px solid #e7dece}}
 @media(max-width:560px){.map-section{padding-top:50px}.map-place-list{grid-template-columns:1fr}#nashik-map{height:330px;min-height:300px}.map-place{padding:13px}}
 
+
+/* Nashik Unfolded practical travel tools */
+.feature-section{padding-top:62px;padding-bottom:62px}
+.tool-panel{display:grid;grid-template-columns:1fr 1fr;background:#f5efe4;border:1px solid #dfd2bf}
+.tool-controls,.budget-controls{padding:25px;display:grid;gap:16px;align-content:start}
+.tool-controls>label,.budget-controls>label,.partner-form>label{display:grid;gap:7px;font-size:11px;font-weight:800;letter-spacing:.04em;color:#5b5a4f}
+.tool-controls select,.budget-controls input,.partner-form input,.partner-form select,.partner-form textarea{width:100%;padding:12px;border:1px solid #d7c9b4;background:#fffdf8;color:#29291f;border-radius:2px;font:500 13px 'Manrope',sans-serif}
+.tool-controls fieldset{border:0;padding:0;margin:0;display:flex;gap:9px 16px;flex-wrap:wrap}
+.tool-controls legend{font-size:11px;font-weight:800;margin-bottom:10px;color:#5b5a4f}
+.check-option{font-size:12px;color:#45453c;display:flex;gap:7px;align-items:center}
+.tool-result{padding:28px;background:#315344;color:#fff;display:flex;flex-direction:column;justify-content:center;min-height:260px}
+.result-kicker,.season-grid article>span,.local-grid article>span,.food-explorer-grid article>span{font-size:9px;letter-spacing:.15em;font-weight:800;color:#b99b68}
+.tool-result h3{font:italic 30px 'DM Serif Display',serif;margin:12px 0}
+.tool-result p,.tool-result li{font-size:12px;line-height:1.7;color:#e2e8df}
+.tool-result ul{padding-left:18px;margin:8px 0}
+.tool-result .route-day{padding:12px 0;border-bottom:1px solid #61796a}
+.tool-result .route-day:last-child{border:0}
+.timeline{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid #cbbda7}
+.timeline article{padding:23px 18px 15px 0;border-right:1px solid #d9cbb7;margin-right:18px;position:relative}
+.timeline article:last-child{border:0;margin:0}
+.timeline article:before{content:"";position:absolute;top:-5px;left:0;width:9px;height:9px;border-radius:50%;background:#a65e3e}
+.timeline span{font-size:9px;letter-spacing:.12em;font-weight:800;color:#a65e3e}
+.timeline h3,.local-grid h3,.season-grid h3,.food-explorer-grid h3{font:italic 22px 'DM Serif Display',serif;margin:11px 0 8px}
+.timeline p,.local-grid p,.season-grid p,.food-explorer-grid p{font-size:12px;line-height:1.75;color:var(--muted);margin:0}
+.small-note{font-size:10px;color:#81796c;line-height:1.65;margin-top:14px}
+.local-grid,.season-grid,.food-explorer-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.local-grid article,.season-grid article,.food-explorer-grid article{padding:22px;background:#f5efe4;border:1px solid #e1d4c1;min-height:190px}
+.local-grid article a{display:inline-block;margin-top:15px;color:#315344;font-size:10px;font-weight:800;text-decoration:none}
+.season-grid{grid-template-columns:repeat(3,1fr)}
+.season-mark{font:italic 30px 'DM Serif Display',serif;color:#b06c48;margin-bottom:18px}
+.season-grid article>span{display:block}
+.budget-controls{grid-template-columns:1fr 1fr}
+.budget-controls label{font-size:10px}
+.budget-total{background:#315344;color:white;padding:30px;display:flex;flex-direction:column;justify-content:center;align-items:flex-start}
+.budget-total>span{font-size:9px;letter-spacing:.15em;color:#d2bc92;font-weight:800}
+.budget-total strong{font:italic 42px 'DM Serif Display',serif;margin:8px 0}
+.budget-total small{font-size:11px;color:#dce4dc;line-height:1.6;margin-bottom:18px}
+.budget-total .btn{background:transparent;color:white;border-color:#9eb0a2}
+.phrase-tool{max-width:720px;border-top:1px solid #d9cbb7}
+.phrase-row{display:flex;justify-content:space-between;align-items:center;padding:15px 4px;border-bottom:1px solid #d9cbb7;gap:15px}
+.phrase-row>div{display:grid;gap:4px}.phrase-row strong{font:italic 21px 'DM Serif Display',serif;color:#303027}.phrase-row small{font-size:11px;color:var(--muted)}
+.speak-phrase{border:1px solid #cbbda7;background:transparent;border-radius:30px;padding:8px 12px;color:#315344;font-size:10px;font-weight:800;cursor:pointer}
+.journal-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.journal-grid figure{margin:0;background:#f5efe4}
+.journal-grid img{display:block;width:100%;height:220px;object-fit:cover;background:#e4dccd}
+.journal-grid figcaption{padding:13px;display:grid;gap:5px}
+.journal-grid figcaption strong{font:italic 18px 'DM Serif Display',serif}
+.journal-grid figcaption span{font-size:10px;color:var(--muted)}
+.partner-panel{display:grid;grid-template-columns:.8fr 1.2fr;gap:30px;padding:28px;background:#f5efe4;border:1px solid #dfd2bf}
+.partner-panel h3{font:italic 28px 'DM Serif Display',serif;margin:0 0 10px}
+.partner-panel p{font-size:12px;line-height:1.7;color:var(--muted)}
+.partner-form{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.partner-form label:nth-child(4){grid-column:1/-1}
+.partner-form button{justify-self:start}
+.faq-list{max-width:850px;border-top:1px solid #d9cbb7}
+.faq-list details{border-bottom:1px solid #d9cbb7;padding:16px 2px}
+.faq-list summary{cursor:pointer;list-style:none;font:italic 20px 'DM Serif Display',serif;color:#303027}
+.faq-list summary::-webkit-details-marker{display:none}
+.faq-list summary:after{content:"+";float:right;font:20px 'Manrope',sans-serif;color:#a65e3e}
+.faq-list details[open] summary:after{content:"−"}
+.faq-list details p{max-width:700px;font-size:12px;line-height:1.75;color:var(--muted);margin:12px 0 0}
+@media(max-width:800px){.timeline{grid-template-columns:1fr 1fr}.timeline article:nth-child(2){border-right:0;margin-right:0}.local-grid,.food-explorer-grid{grid-template-columns:1fr 1fr}.journal-grid{grid-template-columns:1fr 1fr}.partner-panel{grid-template-columns:1fr}}
+@media(max-width:560px){.feature-section{padding-top:45px;padding-bottom:45px}.tool-panel{grid-template-columns:1fr}.tool-controls,.budget-controls{padding:18px}.timeline{grid-template-columns:1fr}.timeline article{border-right:0;border-bottom:1px solid #d9cbb7;margin:0;padding:18px 0}.season-grid{grid-template-columns:1fr}.local-grid,.food-explorer-grid{grid-template-columns:1fr}.journal-grid{grid-template-columns:1fr 1fr}.journal-grid img{height:150px}.partner-form{grid-template-columns:1fr}.partner-form label:nth-child(4){grid-column:auto}.budget-total{padding:23px}.phrase-row strong{font-size:18px}}
+
 </style>
 </head>
 <body>
 <header class="wrap topbar">
 <a class="brand" href="#">nashik<span>.</span>unfolded</a>
-<nav><a href="#interactive-map">Map</a><a href="#places">Places</a><a href="#itineraries">Itineraries</a><a href="#essentials">Travel tips</a><a href="#contact">Contact</a><a class="nav-cta" href="#plan">Plan your visit ↗</a></nav>
+<nav><a href="#interactive-map">Map</a><a href="#places">Places</a><a href="#nashik-timeline">Stories</a><a href="#local-guide">Local guide</a><a href="#trip-builder">Build a trip</a><a href="#essentials">Travel tips</a><a class="nav-cta" href="#contact">Contact ↗</a></nav>
 </header>
 <main>
 <section class="wrap hero" id="contact">
@@ -195,6 +259,131 @@ body{background:var(--paper);background-image:radial-gradient(rgba(92,66,38,.055
 <div class="phrase"><span>Namaskar</span><span>Hello / Greetings</span></div><div class="phrase"><span>Dhanyavaad</span><span>Thank you</span></div><div class="phrase"><span>Kripaya</span><span>Please</span></div><div class="phrase"><span>He kiti aahe?</span><span>How much is this?</span></div><div class="phrase"><span>Mala madat havi aahe</span><span>I need help</span></div><div class="phrase"><span>Shauchalaya kuthe aahe?</span><span>Where is the restroom?</span></div>
 </aside></div></section>
 <section class="food section" id="food"><div class="wrap food-grid"><div class="food-copy"><div class="eyebrow">A taste of the region · चव महाराष्ट्राची</div><h2>Come hungry.</h2><p>Start with misal pav, a plate of poha, or a Maharashtrian thali. Look out for seasonal grapes and local produce too. Small eateries and family-run places often offer their own take on familiar favourites.</p><p class="note">Food varies from kitchen to kitchen. Tell restaurant staff about allergies and dietary needs clearly. “Thoda tikhat” means “a little spicy”.</p></div><div class="food-notes"><div><span>01</span><strong>Misal pav</strong><small>Spiced sprout curry, farsan and pav.</small></div><div><span>02</span><strong>Poha</strong><small>A much-loved breakfast, often finished with lemon and sev.</small></div><div><span>03</span><strong>Maharashtrian thali</strong><small>A generous spread of regional flavours. Ask what is seasonal.</small></div><div><span>04</span><strong>Nashik grapes</strong><small>The district’s agricultural identity is closely tied to grape growing.</small></div></div></div></section>
+
+<section class="wrap section feature-section" id="trip-builder">
+  <div class="section-head"><div><div class="eyebrow">Made around your time</div><h2>Your Nashik, your pace.</h2></div><p>Choose how long you have and what interests you. Get a starting itinerary you can adjust before travelling.</p></div>
+  <div class="tool-panel trip-tool">
+    <div class="tool-controls">
+      <label>How long are you staying?<select id="trip-days"><option value="1">One day</option><option value="2" selected>Two days</option><option value="3">Three days</option></select></label>
+      <label>Your travel style<select id="trip-pace"><option value="easy">Easy-going</option><option value="balanced" selected>Balanced</option><option value="active">Active / outdoors</option></select></label>
+      <fieldset><legend>What interests you?</legend>
+        <label class="check-option"><input type="checkbox" name="trip-interest" value="heritage" checked> Heritage & culture</label>
+        <label class="check-option"><input type="checkbox" name="trip-interest" value="nature"> Hills & nature</label>
+        <label class="check-option"><input type="checkbox" name="trip-interest" value="food" checked> Food & local life</label>
+        <label class="check-option"><input type="checkbox" name="trip-interest" value="vineyard"> Vineyard experiences</label>
+      </fieldset>
+      <button class="btn primary" id="make-itinerary" type="button">Build my itinerary ↗</button>
+    </div>
+    <div class="tool-result" id="itinerary-result" aria-live="polite">
+      <div class="result-kicker">YOUR STARTING PLAN</div><h3>A balanced two-day introduction</h3>
+      <p>Generate a trip plan based on your interests. Travel times and opening details should be checked before you set out.</p>
+    </div>
+  </div>
+</section>
+
+<section class="wrap section feature-section" id="nashik-timeline">
+  <div class="section-head"><div><div class="eyebrow">A city across centuries</div><h2>Nashik through time.</h2></div><p>A short interpretive timeline. It separates documented heritage from religious tradition and avoids pretending that every story has one settled historical date.</p></div>
+  <div class="timeline">
+    <article><span>ANCIENT DECCAN</span><h3>Trirashmi's rock-cut world</h3><p>The Buddhist caves above Nashik preserve monastic spaces, inscriptions and water systems that speak of learning, patronage and trade networks in the ancient Deccan.</p></article>
+    <article><span>EPIC TRADITION</span><h3>Panchavati in sacred memory</h3><p>In the Ramayana tradition, Panchavati is associated with the forest episode of Rama, Sita and Lakshmana. The living landscape of temples and riverfront sites keeps that tradition present.</p></article>
+    <article><span>REGIONAL NETWORKS</span><h3>Temples, markets and routes</h3><p>For centuries, the wider region has been shaped by pilgrimage, agriculture, craft, trade and routes linking the plateau with the western coast.</p></article>
+    <article><span>MODERN NASHIK</span><h3>A changing city, a growing region</h3><p>Rail, industry, education, horticulture and wine-making have helped shape contemporary Nashik, while older neighbourhoods and seasonal traditions remain part of its character.</p></article>
+  </div>
+  <p class="small-note">This is an introductory overview, not a complete chronology. For site-specific dates and interpretation, consult museum, archaeological and official heritage sources.</p>
+</section>
+
+<section class="wrap section feature-section" id="local-guide">
+  <div class="section-head"><div><div class="eyebrow">Beyond the usual checklist</div><h2>See the city at local speed.</h2></div><p>Small experiences can make a visit feel less like ticking off attractions and more like getting to know a place.</p></div>
+  <div class="local-grid">
+    <article><span>01 · EARLY MORNING</span><h3>Walk the riverfront</h3><p>Visit the Godavari ghats in the cooler hours. Keep a respectful distance during rituals and ask before taking photographs.</p><a href="#interactive-map">Find the riverfront on the map ↗</a></article>
+    <article><span>02 · OLD CITY</span><h3>Take the slower lanes</h3><p>Explore the market streets around the older city with time to notice food shops, everyday architecture and the rhythm of local trade.</p><a href="#food">Explore local food ↗</a></article>
+    <article><span>03 · HILLSIDE</span><h3>Look beyond the city centre</h3><p>Pandavleni and the Trimbak-Anjaneri landscape offer a different perspective. Check weather, access and trail conditions before heading out.</p><a href="#interactive-map">Explore the map ↗</a></article>
+    <article><span>04 · LOCAL ETIQUETTE</span><h3>Travel with consideration</h3><p>Dress appropriately at sacred places, follow photography rules, carry water and avoid leaving waste on trails or at heritage sites.</p><a href="#essentials">Read visitor essentials ↗</a></article>
+  </div>
+</section>
+
+<section class="wrap section feature-section" id="season-guide">
+  <div class="section-head"><div><div class="eyebrow">The city changes with the weather</div><h2>When should you come?</h2></div><p>Use the season as a guide, not a guarantee. Rainfall, heat, trail access and event schedules vary from year to year.</p></div>
+  <div class="season-grid">
+    <article><div class="season-mark">01</div><span>OCTOBER – FEBRUARY</span><h3>Cooler days</h3><p>Often the most comfortable window for city sightseeing, heritage walks and day trips. Carry a light layer for early mornings and evenings.</p></article>
+    <article><div class="season-mark">02</div><span>MARCH – MAY</span><h3>Hotter afternoons</h3><p>Plan outdoor visits early, take breaks in the afternoon and carry water. Check heat conditions before longer walks.</p></article>
+    <article><div class="season-mark">03</div><span>JUNE – SEPTEMBER</span><h3>Monsoon greens</h3><p>Hills and waterfalls can look spectacular, but slippery trails, heavy rain and changing road conditions need caution. Avoid unsafe water edges.</p></article>
+  </div>
+</section>
+
+<section class="wrap section feature-section" id="budget-planner">
+  <div class="section-head"><div><div class="eyebrow">A practical trip estimate</div><h2>Plan your travel budget.</h2></div><p>Adjust the numbers to estimate a daily spend. These are editable planning assumptions in Indian rupees, not live prices or quotes.</p></div>
+  <div class="tool-panel budget-tool">
+    <div class="budget-controls">
+      <label>Travellers <input id="budget-people" type="number" min="1" max="12" value="1"></label>
+      <label>Days <input id="budget-days" type="number" min="1" max="30" value="2"></label>
+      <label>Stay per room / night (₹) <input id="budget-stay" type="number" min="0" step="500" value="1800"></label>
+      <label>Food per person / day (₹) <input id="budget-food" type="number" min="0" step="100" value="600"></label>
+      <label>Local transport per day (₹) <input id="budget-transport" type="number" min="0" step="100" value="700"></label>
+      <label>Activities per person (₹) <input id="budget-activities" type="number" min="0" step="100" value="500"></label>
+    </div>
+    <div class="budget-total"><span>ESTIMATED TRIP TOTAL</span><strong id="budget-total">₹5,400</strong><small id="budget-breakdown">Illustrative estimate for 1 traveller over 2 days.</small><button type="button" class="btn" id="budget-reset">Reset estimate</button></div>
+  </div>
+</section>
+
+<section class="wrap section feature-section" id="food-explorer">
+  <div class="section-head"><div><div class="eyebrow">चव महाराष्ट्राची</div><h2>A little taste of Nashik.</h2></div><p>Regional favourites to look out for. Recipes and spice levels differ from place to place, so ask what is in a dish if you have allergies or dietary restrictions.</p></div>
+  <div class="food-explorer-grid">
+    <article><span>BREAKFAST</span><h3>Poha</h3><p>Flattened rice, often finished with lemon, coriander, peanuts or sev.</p></article>
+    <article><span>LOCAL FAVOURITE</span><h3>Misal pav</h3><p>A spicy sprouted-bean curry served with pav and crunchy farsan. Ask for the spice level.</p></article>
+    <article><span>MEAL</span><h3>Maharashtrian thali</h3><p>A regional spread that may include bhakri or chapati, vegetables, dal and seasonal accompaniments.</p></article>
+    <article><span>SEASONAL PRODUCE</span><h3>Nashik grapes</h3><p>The district is known for grape cultivation. Look for seasonal local produce in markets.</p></article>
+  </div>
+</section>
+
+<section class="wrap section feature-section" id="marathi-kit">
+  <div class="section-head"><div><div class="eyebrow">A few words go a long way</div><h2>Your pocket Marathi guide.</h2></div><p>Tap the speaker to hear a browser-generated pronunciation where Marathi text-to-speech is supported. Pronunciation may vary by device.</p></div>
+  <div class="phrase-tool">
+    <div class="phrase-row"><div><strong>Namaskar</strong><small>नमस्कार · Hello / greetings</small></div><button type="button" class="speak-phrase" data-say="नमस्कार" aria-label="Hear Namaskar">▶ Hear</button></div>
+    <div class="phrase-row"><div><strong>Dhanyavaad</strong><small>धन्यवाद · Thank you</small></div><button type="button" class="speak-phrase" data-say="धन्यवाद" aria-label="Hear Dhanyavaad">▶ Hear</button></div>
+    <div class="phrase-row"><div><strong>He kuthe aahe?</strong><small>हे कुठे आहे? · Where is this?</small></div><button type="button" class="speak-phrase" data-say="हे कुठे आहे" aria-label="Hear He kuthe aahe">▶ Hear</button></div>
+    <div class="phrase-row"><div><strong>Kripaya madat kara</strong><small>कृपया मदत करा · Please help me</small></div><button type="button" class="speak-phrase" data-say="कृपया मदत करा" aria-label="Hear Kripaya madat kara">▶ Hear</button></div>
+    <div class="phrase-row"><div><strong>Shauchalaya kuthe aahe?</strong><small>शौचालय कुठे आहे? · Where is the restroom?</small></div><button type="button" class="speak-phrase" data-say="शौचालय कुठे आहे" aria-label="Hear Shauchalaya kuthe aahe">▶ Hear</button></div>
+  </div>
+  <p class="small-note" id="speech-status" aria-live="polite">Audio uses your device's built-in speech feature. If no Marathi voice is installed, use the written phrase.</p>
+</section>
+
+<section class="wrap section feature-section" id="photo-journal">
+  <div class="section-head"><div><div class="eyebrow">A visual field note</div><h2>Nashik in frames.</h2></div><p>A small photo journal of landscapes and heritage around the city. Image credits and source information should be checked on the original Wikimedia Commons file pages.</p></div>
+  <div class="journal-grid">
+    <figure><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/PandavLeni%2CNashik.jpg?width=1000" alt="Pandavleni rock-cut caves"><figcaption><strong>Stone remembers.</strong><span>Trirashmi hill · Buddhist heritage</span></figcaption></figure>
+    <figure><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Anjaneri.jpg?width=1000" alt="Anjaneri hill landscape"><figcaption><strong>Where the hills rise.</strong><span>Anjaneri · Sahyadri landscape</span></figcaption></figure>
+    <figure><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Trimbakeshwar%20temple.jpg?width=1000" alt="Trimbakeshwar temple"><figcaption><strong>Faith and architecture.</strong><span>Trimbakeshwar</span></figcaption></figure>
+    <figure><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Kumbha%20mela%20on%20ghats%20of%20the%20river%20godavari%20nashik.jpg?width=1000" alt="Godavari river ghats"><figcaption><strong>The river's rhythm.</strong><span>Godavari riverfront</span></figcaption></figure>
+  </div>
+</section>
+
+<section class="wrap section feature-section" id="local-partners">
+  <div class="section-head"><div><div class="eyebrow">Made with the community</div><h2>Local knowledge belongs here.</h2></div><p>We welcome enquiries from responsible local guides, stays and experience providers. Submissions are reviewed before anything is listed. This is not a booking or endorsement service.</p></div>
+  <div class="partner-panel">
+    <div><h3>Are you a Nashik-based local provider?</h3><p>Share a short introduction. We may contact you to verify details and discuss a possible editorial listing.</p><p class="small-note">Please do not submit sensitive personal information. No listing is guaranteed.</p></div>
+    <form class="partner-form" action="https://formspree.io/f/xpprjwpk" method="POST">
+      <input type="hidden" name="_subject" value="Local partner enquiry | Nashik Unfolded">
+      <label>Business or service name<input name="business_name" required maxlength="120" placeholder="Your business name"></label>
+      <label>Type of service<select name="service_type" required><option value="">Choose one</option><option>Local guide</option><option>Homestay or accommodation</option><option>Food or local experience</option><option>Transport provider</option><option>Other</option></select></label>
+      <label>Contact email<input type="email" name="partner_email" required placeholder="you@example.com"></label>
+      <label>Tell us about your service<textarea name="service_details" rows="3" required maxlength="1200" placeholder="Location, experience offered and how visitors can reach you"></textarea></label>
+      <button class="btn primary" type="submit">Send for review ↗</button>
+    </form>
+  </div>
+</section>
+
+<section class="wrap section feature-section" id="visitor-faq">
+  <div class="section-head"><div><div class="eyebrow">A few useful answers</div><h2>Before you set off.</h2></div><p>Quick answers for first-time visitors. Confirm current rules and schedules with the relevant venue or authority.</p></div>
+  <div class="faq-list">
+    <details><summary>How many days should I spend in Nashik?</summary><p>One day covers a brief city introduction. Two or three days allow time for heritage, the riverfront and a day trip. Add more time if you want a slower pace or several outdoor excursions.</p></details>
+    <details><summary>Can I visit Trimbakeshwar and Pandavleni on the same day?</summary><p>It may be possible with an early start and private transport, but it makes for a long day. Check current temple and cave access, traffic and weather before planning.</p></details>
+    <details><summary>Is Nashik suitable during monsoon?</summary><p>Yes, the landscape can be beautiful, but heavy rain can make trails slippery and affect road conditions. Avoid unsafe waterfall edges and follow local warnings.</p></details>
+    <details><summary>How can international visitors get around?</summary><p>Options include auto-rickshaws, local buses and app-based cabs where available. For sites outside the city, arrange return transport in advance and confirm the fare or booking terms.</p></details>
+    <details><summary>Is Nashik Unfolded an official tourism website?</summary><p>No. Nashik Unfolded is an independent travel guide. Use official tourism and venue sources for current opening hours, entry rules, permits and event updates.</p></details>
+  </div>
+</section>
+
 <section class="wrap section" id="plan"><div class="section-head"><div><div class="eyebrow">Your trip starts here</div><h2>Keep exploring.</h2></div><p>Use official tourism resources to confirm current information before travelling.</p></div><div class="hero-actions"><a class="btn primary" href="https://maharashtratourism.gov.in/districts/nashik/" target="_blank" rel="noopener">Maharashtra Tourism ↗</a><a class="btn" href="https://nashik.gov.in/en/tourism/" target="_blank" rel="noopener">Nashik District Tourism ↗</a><a class="btn" href="https://tourism.nmc.gov.in/" target="_blank" rel="noopener">Nashik City Tourism ↗</a></div></section>
 
 
@@ -245,6 +434,82 @@ const filters=document.querySelectorAll('.filter');const cards=document.querySel
   }));
   setTimeout(()=>map.invalidateSize(),250);
   window.addEventListener('resize',()=>map.invalidateSize());
+})();
+</script>
+
+
+<script>
+(function(){
+  const $=id=>document.getElementById(id);
+  const itineraryData={
+    heritage:[
+      {title:'Day start · Pandavleni Caves',detail:'Visit the Trirashmi hill caves in the cooler morning hours. Check entry hours and access before leaving.'},
+      {title:'Midday · Panchavati',detail:'Explore the old-city area and its Ramayana traditions. Keep time for a relaxed lunch.'},
+      {title:'Evening · Ramkund',detail:'Walk the Godavari riverfront respectfully and observe local life.'}
+    ],
+    nature:[
+      {title:'Morning · Anjaneri landscape',detail:'Choose a suitable trail only after checking weather, local access and trail conditions. Start early.'},
+      {title:'Afternoon · Slow lunch',detail:'Rest, hydrate and enjoy a local meal. Avoid overloading a day with distant stops.'},
+      {title:'Evening · City return',detail:'Return before dark if travelling on unfamiliar rural roads.'}
+    ],
+    food:[
+      {title:'Morning · Local breakfast',detail:'Try poha or another breakfast special at a busy local eatery.'},
+      {title:'Afternoon · Market and thali',detail:'Explore the market lanes and look for a seasonal Maharashtrian meal.'},
+      {title:'Evening · Misal pav',detail:'Try a local misal variation. Ask for the spice level and ingredients.'}
+    ],
+    vineyard:[
+      {title:'Plan ahead · Vineyard visit',detail:'Check the estate’s current visitor policy, age requirements, tour slots and booking rules directly before travelling.'},
+      {title:'Keep the day flexible',detail:'Pair the visit with a relaxed meal or nearby countryside stop. Arrange a safe return journey.'}
+    ]
+  };
+  function buildTrip(){
+    const days=Math.max(1,Math.min(3,Number($('trip-days').value)||1));
+    const pace=$('trip-pace').value;
+    const selected=[...document.querySelectorAll('input[name="trip-interest"]:checked')].map(x=>x.value);
+    const out=$('itinerary-result');
+    if(!selected.length){out.innerHTML='<div class="result-kicker">ONE QUICK STEP</div><h3>Choose an interest first.</h3><p>Select at least one interest to create a useful starting route.</p>';return;}
+    const items=selected.flatMap(k=>itineraryData[k]||[]);
+    const limit=pace==='easy'?2:pace==='active'?4:3;
+    const total=Math.max(days,Math.min(items.length,days*limit));
+    const chosen=items.slice(0,total);
+    const perDay=Math.ceil(chosen.length/days);
+    let result='<div class="result-kicker">YOUR '+days+'-DAY STARTING PLAN</div><h3>'+ (pace==='easy'?'A slower journey':pace==='active'?'A fuller adventure':'A balanced Nashik visit')+'</h3>';
+    for(let d=0;d<days;d++){
+      const dayItems=chosen.slice(d*perDay,(d+1)*perDay);
+      if(!dayItems.length)continue;
+      result+='<div class="route-day"><strong>Day '+(d+1)+'</strong><ul>'+dayItems.map(x=>'<li><b>'+x.title+'</b><br>'+x.detail+'</li>').join('')+'</ul></div>';
+    }
+    result+='<p>Use the map to check locations. This is a suggested sequence, not a live route or confirmation of opening hours.</p>';
+    out.innerHTML=result;
+  }
+  $('make-itinerary')?.addEventListener('click',buildTrip);
+  const budgetIds=['budget-people','budget-days','budget-stay','budget-food','budget-transport','budget-activities'];
+  function updateBudget(){
+    const val=id=>Math.max(0,Number($(id).value)||0);
+    const people=Math.max(1,Math.min(12,val('budget-people')));
+    const days=Math.max(1,Math.min(30,val('budget-days')));
+    const stay=val('budget-stay')*days*Math.ceil(people/2);
+    const food=val('budget-food')*people*days;
+    const transport=val('budget-transport')*days;
+    const activities=val('budget-activities')*people;
+    const total=stay+food+transport+activities;
+    $('budget-total').textContent='₹'+Math.round(total).toLocaleString('en-IN');
+    $('budget-breakdown').textContent='Stay ₹'+Math.round(stay).toLocaleString('en-IN')+' · Food ₹'+Math.round(food).toLocaleString('en-IN')+' · Transport ₹'+Math.round(transport).toLocaleString('en-IN')+' · Activities ₹'+Math.round(activities).toLocaleString('en-IN')+'. Assumes one room per two travellers.';
+  }
+  budgetIds.forEach(id=>$(id)?.addEventListener('input',updateBudget));
+  $('budget-reset')?.addEventListener('click',()=>{const defaults={'budget-people':1,'budget-days':2,'budget-stay':1800,'budget-food':600,'budget-transport':700,'budget-activities':500};Object.entries(defaults).forEach(([id,v])=>$(id).value=v);updateBudget();});
+  updateBudget();
+  document.querySelectorAll('.speak-phrase').forEach(button=>button.addEventListener('click',()=>{
+    const status=$('speech-status');
+    if(!('speechSynthesis' in window)){status.textContent='Speech playback is not supported by this browser. Use the written phrase instead.';return;}
+    window.speechSynthesis.cancel();
+    const utterance=new SpeechSynthesisUtterance(button.dataset.say);
+    utterance.lang='mr-IN';
+    utterance.onstart=()=>status.textContent='Playing Marathi pronunciation…';
+    utterance.onerror=()=>status.textContent='No Marathi voice is available on this device. Use the written phrase instead.';
+    utterance.onend=()=>status.textContent='Audio uses your device’s built-in speech feature. Pronunciation may vary by device.';
+    window.speechSynthesis.speak(utterance);
+  }));
 })();
 </script>
 
