@@ -75,12 +75,37 @@ body{background:var(--paper);background-image:radial-gradient(rgba(92,66,38,.055
 .food-notes small{font-size:11px;line-height:1.6;color:var(--muted);margin-top:4px}
 @media(max-width:560px){.food-notes{grid-template-columns:1fr}}
 
+
+/* Interactive Nashik map */
+.map-section{padding-top:66px;padding-bottom:70px}
+.map-toolbar{display:flex;gap:8px;flex-wrap:wrap;margin:-5px 0 18px}
+.map-filter{border:1px solid var(--line);background:transparent;color:#5d5b50;padding:9px 14px;border-radius:30px;font:600 11px 'Manrope',sans-serif;cursor:pointer}
+.map-filter.active,.map-filter:hover{background:var(--green);border-color:var(--green);color:#fff}
+.map-layout{display:grid;grid-template-columns:1.55fr .8fr;gap:15px;align-items:stretch}
+#nashik-map{height:440px;min-height:360px;background:#ded8ca;border:1px solid #d6c8b2;z-index:1}
+.map-place-list{background:#fffaf1;border:1px solid #ded1bc;display:flex;flex-direction:column}
+.map-place{border:0;border-bottom:1px solid #e7dece;background:transparent;padding:16px 15px;display:flex;align-items:center;gap:12px;text-align:left;cursor:pointer;color:var(--ink);font-family:'Manrope',sans-serif}
+.map-place:last-child{border-bottom:0}
+.map-place:hover,.map-place.active{background:#f0e7d7}
+.map-place-number{font:italic 19px 'DM Serif Display',serif;color:var(--rust);min-width:22px}
+.map-place>span:nth-child(2){display:flex;flex-direction:column;gap:4px;flex:1}
+.map-place strong{font-size:12px}.map-place small{font-size:10px;color:var(--muted)}
+.map-arrow{font-size:16px;color:var(--rust)}
+.map-disclaimer{font-size:10px;line-height:1.6;color:#777064;margin:12px 0 0}
+.leaflet-popup-content-wrapper{border-radius:3px;background:#fffaf1;color:#282820;font-family:'Manrope',sans-serif;box-shadow:0 4px 18px rgba(30,30,20,.16)}
+.leaflet-popup-content{margin:12px 14px;font-size:12px;line-height:1.55}
+.leaflet-popup-content strong{font:600 18px 'DM Serif Display',serif;display:block;margin-bottom:4px}
+.leaflet-popup-content a{display:inline-block;margin-top:7px;color:#315344;font-weight:800;text-decoration:none}
+.leaflet-control-attribution{font-size:9px!important}
+@media(max-width:800px){.map-layout{grid-template-columns:1fr}#nashik-map{height:360px;min-height:320px}.map-place-list{display:grid;grid-template-columns:1fr 1fr}.map-place{border-right:1px solid #e7dece}}
+@media(max-width:560px){.map-section{padding-top:50px}.map-place-list{grid-template-columns:1fr}#nashik-map{height:330px;min-height:300px}.map-place{padding:13px}}
+
 </style>
 </head>
 <body>
 <header class="wrap topbar">
 <a class="brand" href="#">nashik<span>.</span>unfolded</a>
-<nav><a href="#places">Places</a><a href="#itineraries">Itineraries</a><a href="#essentials">Travel tips</a><a href="#contact">Contact</a><a class="nav-cta" href="#plan">Plan your visit ↗</a></nav>
+<nav><a href="#interactive-map">Map</a><a href="#places">Places</a><a href="#itineraries">Itineraries</a><a href="#essentials">Travel tips</a><a href="#contact">Contact</a><a class="nav-cta" href="#plan">Plan your visit ↗</a></nav>
 </header>
 <main>
 <section class="wrap hero" id="contact">
@@ -114,6 +139,31 @@ body{background:var(--paper);background-image:radial-gradient(rgba(92,66,38,.055
     <article class="story-card story-river"><span>03 / THE CITY'S RHYTHM</span><h3>The Godavari, every day</h3><p>Beyond landmark views, the riverfront is part of ordinary life: morning walks, market lanes, rituals, conversations and the changing light along the ghats.</p><a href="https://nashik.gov.in/en/tourism/places-of-interest/" target="_blank" rel="noopener">Explore the riverfront ↗</a></article>
     <article class="story-card story-marathi"><span>04 / LOCAL CULTURE</span><h3>Marathi warmth, Nashik flavour</h3><p>Listen for Marathi in the markets, try a local breakfast, notice the old wada streets and make time for a simple thali. Culture is not only in monuments; it is also in how a place welcomes you.</p><a href="#food">Taste the region ↓</a></article>
   </div>
+</section>
+
+<section class="wrap section map-section" id="interactive-map">
+  <div class="section-head">
+    <div><div class="eyebrow">Find your way around</div><h2>Nashik, on the map.</h2></div>
+    <p>From ancient hill caves to the Godavari riverfront and vineyard country. Choose a place to see its location and open directions.</p>
+  </div>
+  <div class="map-toolbar" role="group" aria-label="Filter map places">
+    <button class="map-filter active" type="button" data-map-filter="all">All places</button>
+    <button class="map-filter" type="button" data-map-filter="heritage">Heritage</button>
+    <button class="map-filter" type="button" data-map-filter="nature">Nature</button>
+    <button class="map-filter" type="button" data-map-filter="food">Wine country</button>
+    <button class="map-filter" type="button" data-map-filter="transport">Transport</button>
+  </div>
+  <div class="map-layout">
+    <div id="nashik-map" role="application" aria-label="Interactive map of selected Nashik attractions"></div>
+    <div class="map-place-list" id="map-place-list" aria-label="Places on the map">
+      <button class="map-place active" type="button" data-map-id="ramkund"><span class="map-place-number">01</span><span><strong>Ramkund & Godavari ghats</strong><small>Riverfront · Panchavati</small></span><span class="map-arrow">↗</span></button>
+      <button class="map-place" type="button" data-map-id="pandavleni"><span class="map-place-number">02</span><span><strong>Pandavleni / Trirashmi Caves</strong><small>Ancient Buddhist heritage</small></span><span class="map-arrow">↗</span></button>
+      <button class="map-place" type="button" data-map-id="trimbakeshwar"><span class="map-place-number">03</span><span><strong>Trimbakeshwar</strong><small>Temple town · approx. 28 km</small></span><span class="map-arrow">↗</span></button>
+      <button class="map-place" type="button" data-map-id="sula"><span class="map-place-number">04</span><span><strong>Sula Vineyards</strong><small>Vineyard country · Govardhan</small></span><span class="map-arrow">↗</span></button>
+      <button class="map-place" type="button" data-map-id="cbs"><span class="map-place-number">05</span><span><strong>Central Bus Stand (CBS)</strong><small>City bus and local transport hub</small></span><span class="map-arrow">↗</span></button>
+    </div>
+  </div>
+  <p class="map-disclaimer">Map pins are location references, not guaranteed entrances or parking points. Check current access, opening information and local directions before setting out. Map data © OpenStreetMap contributors.</p>
 </section>
 <section class="wrap section" id="places">
 <div class="section-head"><div><div class="eyebrow">The city and beyond</div><h2>Find your Nashik</h2></div><p>Start with the places that make this region distinctive. Distances are approximate and measured from central Nashik.</p></div>
@@ -153,4 +203,49 @@ body{background:var(--paper);background-image:radial-gradient(rgba(92,66,38,.055
 <script>
 const filters=document.querySelectorAll('.filter');const cards=document.querySelectorAll('.place');filters.forEach(button=>button.addEventListener('click',()=>{filters.forEach(b=>b.classList.remove('active'));button.classList.add('active');const value=button.dataset.filter;cards.forEach(card=>{card.hidden=value!=='all'&&card.dataset.category!==value;});}));
 </script>
+
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+<script>
+(function(){
+  const mapEl=document.getElementById('nashik-map');
+  if(!mapEl||!window.L)return;
+  const places=[
+    {id:'ramkund',name:'Ramkund & Godavari ghats',type:'heritage',label:'Riverfront · Panchavati',lat:20.0073,lng:73.7925,desc:'A historic riverfront precinct where sacred traditions and everyday Nashik meet.',directions:'https://www.google.com/maps/search/?api=1&query=Ramkund%2C+Nashik'},
+    {id:'pandavleni',name:'Pandavleni / Trirashmi Caves',type:'heritage',label:'Ancient Buddhist heritage',lat:19.9412,lng:73.7486,desc:'Ancient Buddhist rock-cut caves on Trirashmi Hill. This pin is within the cave-site area, not a verified ticket-gate coordinate. Follow official entrance signage.',directions:'https://www.google.com/maps/search/?api=1&query=Pandavleni+Caves%2C+Nashik'},
+    {id:'trimbakeshwar',name:'Trimbakeshwar',type:'heritage',label:'Temple town · approx. 28 km',lat:19.93222,lng:73.53083,desc:'A historic temple town beneath the Brahmagiri hills. Confirm current temple access and local notices before travelling.',directions:'https://www.google.com/maps/search/?api=1&query=Trimbakeshwar+Temple%2C+Maharashtra'},
+    {id:'sula',name:'Sula Vineyards',type:'food',label:'Vineyard country · Govardhan',lat:20.0066,lng:73.68778,desc:'A vineyard estate in Nashik’s wine-growing region. Check tour availability, visitor rules and bookings with the venue.',directions:'https://www.google.com/maps/search/?api=1&query=Sula+Vineyards%2C+Nashik'},
+    {id:'cbs',name:'Central Bus Stand (CBS)',type:'transport',label:'City bus and local transport hub',lat:20.0005,lng:73.7812,desc:'A central transport reference point for local buses and onward city travel.',directions:'https://www.google.com/maps/search/?api=1&query=Central+Bus+Stand%2C+Nashik'}
+  ];
+  const map=L.map('nashik-map',{scrollWheelZoom:false}).setView([19.98,73.70],11);
+  L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'}).addTo(map);
+  const markers={};
+  const bounds=[];
+  places.forEach(p=>{
+    const marker=L.marker([p.lat,p.lng]).addTo(map);
+    marker.bindPopup('<strong>'+p.name+'</strong>'+p.label+'<br>'+p.desc+'<br><a href="'+p.directions+'" target="_blank" rel="noopener">Open directions ↗</a>');
+    marker.on('click',()=>selectPlace(p.id,false));
+    markers[p.id]=marker;
+    bounds.push([p.lat,p.lng]);
+  });
+  function selectPlace(id,openPopup){
+    const p=places.find(x=>x.id===id);if(!p)return;
+    document.querySelectorAll('.map-place').forEach(b=>b.classList.toggle('active',b.dataset.mapId===id));
+    map.flyTo([p.lat,p.lng],13,{duration:.65});
+    if(openPopup)markers[id].openPopup();
+  }
+  document.querySelectorAll('.map-place').forEach(b=>b.addEventListener('click',()=>selectPlace(b.dataset.mapId,true)));
+  document.querySelectorAll('.map-filter').forEach(b=>b.addEventListener('click',()=>{
+    document.querySelectorAll('.map-filter').forEach(x=>x.classList.toggle('active',x===b));
+    const type=b.dataset.mapFilter;
+    const visible=places.filter(p=>type==='all'||p.type===type);
+    Object.entries(markers).forEach(([id,m])=>{const p=places.find(x=>x.id===id);if(type==='all'||p.type===type){if(!map.hasLayer(m))m.addTo(map)}else if(map.hasLayer(m))map.removeLayer(m)});
+    if(visible.length>1)map.fitBounds(visible.map(p=>[p.lat,p.lng]),{padding:[30,30]});
+    else if(visible.length===1)selectPlace(visible[0].id,true);
+  }));
+  setTimeout(()=>map.invalidateSize(),250);
+  window.addEventListener('resize',()=>map.invalidateSize());
+})();
+</script>
+
 </body></html>
