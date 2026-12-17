@@ -67,6 +67,14 @@ body{background:var(--paper);background-image:radial-gradient(rgba(92,66,38,.055
 @media(max-width:800px){.hero{grid-template-columns:1fr;padding-top:34px}.hero-enquiry{max-width:650px}.hero-photo-band{margin:0 15px;height:190px}.story-grid{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:560px){.hero{padding-top:28px;gap:22px}.hero h1{font-size:49px}.hero-enquiry{padding:23px 18px 19px}.hero-photo-band{height:155px}.hero-photo-caption strong{font-size:22px}.story-section{padding-top:52px}.story-grid{grid-template-columns:1fr}.story-card{min-height:225px}.story-card h3{margin-top:17px}.strip-inner small{font-size:9px}.food-grid{grid-template-columns:1fr}}
 
+
+.food-notes{display:grid;grid-template-columns:1fr 1fr;gap:0 20px;border-top:1px solid #cdbda4}
+.food-notes>div{padding:16px 0;border-bottom:1px solid #cdbda4;display:grid;grid-template-columns:28px 1fr;column-gap:10px;align-content:start}
+.food-notes span{grid-row:span 2;font-size:10px;color:var(--rust);font-weight:800;padding-top:4px}
+.food-notes strong{font:600 19px 'DM Serif Display',serif}
+.food-notes small{font-size:11px;line-height:1.6;color:var(--muted);margin-top:4px}
+@media(max-width:560px){.food-notes{grid-template-columns:1fr}}
+
 </style>
 </head>
 <body>
@@ -136,7 +144,7 @@ body{background:var(--paper);background-image:radial-gradient(rgba(92,66,38,.055
 <aside class="phrase-box"><h3>A little Marathi goes a long way.</h3><p>English is understood in many hotels and tourist-facing businesses, but a few local words are always welcome.</p>
 <div class="phrase"><span>Namaskar</span><span>Hello / Greetings</span></div><div class="phrase"><span>Dhanyavaad</span><span>Thank you</span></div><div class="phrase"><span>Kripaya</span><span>Please</span></div><div class="phrase"><span>He kiti aahe?</span><span>How much is this?</span></div><div class="phrase"><span>Mala madat havi aahe</span><span>I need help</span></div><div class="phrase"><span>Shauchalaya kuthe aahe?</span><span>Where is the restroom?</span></div>
 </aside></div></section>
-<section class="food section"><div class="wrap food-grid"><img class="food-image" loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Sula_wine_yard_%2Cnashik.JPG?width=1200" alt="Vineyard landscape in Nashik"><small class="photo-credit">Photo: Mahi29 · <a href="https://commons.wikimedia.org/wiki/File:Sula_wine_yard_,nashik.JPG" target="_blank" rel="noopener">Wikimedia Commons</a> · CC BY-SA 4.0</small><div class="food-copy"><div class="eyebrow">A taste of the region</div><h2>Come hungry.</h2><p>Try a traditional Maharashtrian thali, misal pav, poha for breakfast and seasonal local produce. Nashik is also known for grapes and its surrounding wine region. Tell restaurant staff about allergies and dietary needs clearly.</p><p class="note">Food preferences and spice levels vary by restaurant. “Thoda tikhat” means “a little spicy”.</p></div></div></section>
+<section class="food section" id="food"><div class="wrap food-grid"><div class="food-copy"><div class="eyebrow">A taste of the region · चव महाराष्ट्राची</div><h2>Come hungry.</h2><p>Start with misal pav, a plate of poha, or a Maharashtrian thali. Look out for seasonal grapes and local produce too. Small eateries and family-run places often offer their own take on familiar favourites.</p><p class="note">Food varies from kitchen to kitchen. Tell restaurant staff about allergies and dietary needs clearly. “Thoda tikhat” means “a little spicy”.</p></div><div class="food-notes"><div><span>01</span><strong>Misal pav</strong><small>Spiced sprout curry, farsan and pav.</small></div><div><span>02</span><strong>Poha</strong><small>A much-loved breakfast, often finished with lemon and sev.</small></div><div><span>03</span><strong>Maharashtrian thali</strong><small>A generous spread of regional flavours. Ask what is seasonal.</small></div><div><span>04</span><strong>Nashik grapes</strong><small>The district’s agricultural identity is closely tied to grape growing.</small></div></div></div></section>
 <section class="wrap section" id="plan"><div class="section-head"><div><div class="eyebrow">Your trip starts here</div><h2>Keep exploring.</h2></div><p>Use official tourism resources to confirm current information before travelling.</p></div><div class="hero-actions"><a class="btn primary" href="https://maharashtratourism.gov.in/districts/nashik/" target="_blank" rel="noopener">Maharashtra Tourism ↗</a><a class="btn" href="https://nashik.gov.in/en/tourism/" target="_blank" rel="noopener">Nashik District Tourism ↗</a><a class="btn" href="https://tourism.nmc.gov.in/" target="_blank" rel="noopener">Nashik City Tourism ↗</a></div></section>
 
 
