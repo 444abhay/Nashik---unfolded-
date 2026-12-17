@@ -166,13 +166,69 @@ body{background:var(--paper);background-image:radial-gradient(rgba(92,66,38,.055
 
 .mobile-menu-btn{display:none;border:1px solid var(--line);background:transparent;color:var(--ink);padding:9px 12px;font:700 11px 'Manrope',sans-serif;border-radius:3px;cursor:pointer}
 @media(max-width:560px){.topbar{position:relative}.mobile-menu-btn{display:block}nav#site-nav{display:none;position:absolute;z-index:50;top:64px;left:0;right:0;background:#fbf8f1;border:1px solid var(--line);padding:12px;box-shadow:0 12px 22px rgba(0,0,0,.09);align-items:stretch;gap:0;flex-direction:column}nav#site-nav.menu-open{display:flex}nav#site-nav a,nav#site-nav a:not(.nav-cta){display:block;padding:12px 10px;font-size:13px}.nav-cta{margin-top:6px;text-align:center}}
+
+/* NASHIK UNFOLDED · EDITORIAL REDESIGN */
+:root{--paper:#f2ede3;--ink:#20271f;--muted:#72756b;--green:#203d32;--rust:#ad593d;--line:#d8d0c1;--white:#fffdf8;--gold:#c69a5b}
+body{font-family:'Manrope',sans-serif;letter-spacing:-.012em}
+::selection{background:#c69a5b;color:#20271f}
+.wrap{width:min(1200px,calc(100% - 56px))}
+.topbar{height:84px;border-bottom:1px solid rgba(32,39,31,.16);position:relative;z-index:20}
+.brand{font-size:27px;letter-spacing:-1.1px}
+nav{gap:25px}
+nav a{font-size:12px;letter-spacing:.015em;transition:color .2s ease,opacity .2s ease}
+nav a[aria-current="page"]{color:var(--rust);position:relative}
+nav a[aria-current="page"]:after{content:"";position:absolute;left:0;right:0;bottom:-9px;height:1px;background:var(--rust)}
+.nav-cta{padding:12px 18px;border-radius:2px;letter-spacing:.04em;text-transform:uppercase;font-size:10px}
+.btn{border-radius:2px;letter-spacing:.045em;text-transform:uppercase;font-size:10px;padding:14px 19px}
+.btn.primary{background:var(--green);box-shadow:0 7px 18px rgba(32,61,50,.13)}
+.section{padding-top:78px;padding-bottom:78px}
+.section-head{margin-bottom:34px;align-items:end}
+.section-head h2,.section h2{font-family:'DM Serif Display',serif;font-weight:400;letter-spacing:-.035em;line-height:1.04}
+.section-head h2{font-size:clamp(34px,4vw,54px)}
+.section-head p{max-width:390px;line-height:1.85;color:var(--muted);font-size:13px}
+.eyebrow{font-size:10px;letter-spacing:2.4px;color:var(--rust);font-weight:800}
+.editorial-masthead{position:relative;isolation:isolate;overflow:hidden;margin:30px auto 0;min-height:285px;padding:48px 58px 44px;background:#203d32;color:#f7f0e4;display:flex;flex-direction:column;justify-content:flex-end}
+.editorial-masthead:before,.editorial-masthead:after{content:"";position:absolute;z-index:-1;pointer-events:none}
+.editorial-masthead:before{width:480px;height:480px;border:1px solid rgba(238,224,199,.2);border-radius:50%;right:5%;top:-235px;box-shadow:0 0 0 35px rgba(238,224,199,.035),0 0 0 75px rgba(238,224,199,.025)}
+.editorial-masthead:after{width:38%;height:1px;right:0;bottom:42px;background:linear-gradient(90deg,transparent,rgba(238,224,199,.35))}
+.masthead-top{display:flex;justify-content:space-between;align-items:center;gap:20px;margin-bottom:auto}
+.masthead-kicker{font-size:9px;letter-spacing:2.6px;text-transform:uppercase;color:#d9b887}
+.masthead-number{font-family:'DM Serif Display',serif;font-size:18px;color:rgba(247,240,228,.55)}
+.editorial-masthead h1{font-family:'DM Serif Display',serif;font-weight:400;font-size:clamp(42px,6vw,76px);line-height:.98;letter-spacing:-.045em;max-width:760px;margin:42px 0 13px}
+.editorial-masthead p{font-size:13px;line-height:1.8;color:rgba(247,240,228,.78);max-width:590px;margin:0}
+.masthead-rule{width:42px;height:2px;background:var(--gold);margin-bottom:18px}
+.hero{padding-top:54px;padding-bottom:58px;gap:34px}
+.hero-copy{background:var(--green);color:#f7f0e4;padding:clamp(28px,4vw,52px);min-height:430px;display:flex;flex-direction:column;justify-content:center;position:relative;overflow:hidden}
+.hero-copy:after{content:"";position:absolute;width:310px;height:310px;border:1px solid rgba(255,255,255,.14);border-radius:50%;right:-145px;top:-125px;box-shadow:0 0 0 28px rgba(255,255,255,.025),0 0 0 58px rgba(255,255,255,.02);pointer-events:none}
+.hero-copy .eyebrow{color:#d9b887}
+.hero-copy h1{font-family:'DM Serif Display',serif;font-weight:400;letter-spacing:-.045em;line-height:.98;font-size:clamp(42px,5vw,68px);margin:20px 0}
+.hero-copy h1 em{color:#d8b37c}
+.hero-copy>p{color:rgba(247,240,228,.78);font-size:13px;line-height:1.9;max-width:470px}
+.hero-local{color:#d9b887!important;border-top:1px solid rgba(255,255,255,.18);padding-top:16px;margin-top:20px}
+.hero-copy .btn{background:#f1e8d8;color:var(--green)}
+.hero-copy .btn.primary{background:#c69a5b;color:#20271f}
+.hero-enquiry{background:var(--white);padding:30px;box-shadow:0 18px 55px rgba(38,39,30,.09);border:1px solid rgba(32,39,31,.08)}
+.form-kicker{letter-spacing:2px;color:var(--rust);font-size:9px;font-weight:800}
+.hero-enquiry h2{font-family:'DM Serif Display',serif;font-size:34px;font-weight:400;letter-spacing:-.03em}
+.place,.story-card,.local-grid article,.directory-grid a,.partner-panel,.tool-panel,.faq-item{border-radius:2px;box-shadow:0 12px 35px rgba(44,42,32,.055)}
+.place{border:1px solid rgba(32,39,31,.08);transition:transform .25s ease,box-shadow .25s ease}
+.place:hover{transform:translateY(-4px);box-shadow:0 18px 38px rgba(44,42,32,.11)}
+.place img{display:block}
+.place-body{padding:22px}
+.place-body h3,.story-card h3,.local-grid h3{font-family:'DM Serif Display',serif;font-weight:400;letter-spacing:-.02em;font-size:27px}
+.directory-grid a{background:#fffdf8;border:1px solid var(--line);transition:transform .2s ease,border-color .2s ease}
+.directory-grid a:hover{transform:translateY(-4px);border-color:var(--gold)}
+footer{margin-top:30px}
+@media(max-width:800px){.wrap{width:min(100% - 36px,680px)}.topbar{height:72px}.editorial-masthead{padding:32px 28px;min-height:255px;margin-top:18px}.editorial-masthead h1{font-size:clamp(42px,10vw,62px)}.section{padding-top:58px;padding-bottom:58px}.hero{padding-top:28px;gap:18px}.hero-copy{min-height:360px}.hero-enquiry{padding:24px}}
+@media(max-width:560px){.wrap{width:calc(100% - 30px)}.editorial-masthead{padding:27px 22px;min-height:245px}.editorial-masthead h1{font-size:43px}.masthead-number{font-size:15px}.hero-copy{padding:27px 23px;min-height:340px}.hero-copy h1{font-size:45px}.hero-enquiry{padding:22px}.section-head h2{font-size:37px}}
+
 </style>
 <meta name="description" content="Discover Buddhist rock-cut caves, Panchavati traditions and the cultural layers of Nashik."></head><body><header class="wrap topbar">
 <a class="brand" href="index.html">nashik<span>.</span>unfolded</a>
 <button class="mobile-menu-btn" type="button" aria-expanded="false" aria-controls="site-nav">Menu ☰</button>
 <nav id="site-nav">
-<a href="places.html">Places</a><a href="map.html">Map</a><a href="heritage.html">Heritage</a><a href="culture.html">Local culture</a><a href="plan.html">Plan your trip</a><a class="nav-cta" href="index.html#contact">Enquire ↗</a>
-</nav></header><main><section class="wrap section story-section" id="stories">
+<a href="places.html">Places</a><a href="map.html">Map</a><a href="heritage.html" aria-current="page">Heritage</a><a href="culture.html">Local culture</a><a href="plan.html">Plan your trip</a><a class="nav-cta" href="index.html#contact">Enquire ↗</a>
+</nav></header><main><section class="wrap editorial-masthead" aria-label="Stories beneath the surface"><div class="masthead-top"><span class="masthead-kicker">CULTURE · MEMORY · TIME</span><span class="masthead-number">N° 03 / 06</span></div><div class="masthead-rule"></div><h1>Stories beneath the surface</h1><p>A city shaped by layered inheritances, living traditions and the everyday rhythms of the Godavari.</p></section><section class="wrap section story-section" id="stories">
   <div class="section-head"><div><div class="eyebrow">A region of many layers</div><h2>One city. Many inheritances.</h2></div><p>Nashik is not one story told in one voice. Explore its histories, faith traditions and everyday culture with curiosity and respect.</p></div>
   <div class="story-grid">
     <article class="story-card story-buddhist"><span>01 / ANCIENT HERITAGE</span><h3>Carved by Buddhist hands</h3><p>The Trirashmi hill caves, popularly called Pandavleni, began as Buddhist monastic spaces. Their rock-cut halls, inscriptions and water cisterns reveal a sophisticated world of learning, patronage and craft. The site also carries Jain associations.</p><a href="https://maharashtratourism.gov.in/cave/pandavleni/" target="_blank" rel="noopener">Explore the cave history ↗</a></article>
